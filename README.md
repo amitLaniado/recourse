@@ -42,6 +42,9 @@ The demo deploys the contract, starts five HTTP APIs, and shows one honest sale,
 a zero price, a vanished provider, a buyer lying about silence, and a provider that signs two
 answers. It checks every result against the chain and exits with an error if one is wrong.
 
+A full testnet run on 25 December 2026 is recorded in contract
+[`CDJL4APS…YZR2SL`](https://stellar.expert/explorer/testnet/contract/CDJL4APS6RE6E7R247Z4MYP3G6OPWBYXY77EA32H6WMOUYBEWOYZR2SL).
+
 ```sh
 cargo test                # contract
 npm test                  # SDK
